@@ -1,18 +1,18 @@
 # Tasks
 
-- [ ] Task 1: Initialize Git repository
-  - [ ] Check if Git is already initialized
-  - [ ] If not, run `git init`
-  - [ ] Create `.gitignore` file for node_modules and dist
-  - [ ] Stage all files
-  - [ ] Make initial commit
+- [x] Task 1: Initialize Git repository
+  - [x] Check if Git is already initialized
+  - [x] If not, run `git init`
+  - [x] Create `.gitignore` file for node_modules and dist
+  - [x] Stage all files
+  - [x] Make initial commit
 
-- [ ] Task 2: Verify build process
-  - [ ] Run `npm run build`
-  - [ ] Verify dist folder is created
-  - [ ] Check that all assets are included
+- [x] Task 2: Verify build process
+  - [x] Run `npm run build`
+  - [x] Verify dist folder is created
+  - [x] Check that all assets are included
 
-- [ ] Task 3: Configure Vercel deployment
+- [x] Task 3: Configure Vercel deployment
   - [ ] Install Vercel CLI globally
   - [ ] Login to Vercel (or create account)
   - [ ] Run `vercel` command in project root

@@ -357,6 +357,43 @@ export default function App() {
               </div>
             </div>
 
+            {/* Workflow Step Screenshots */}
+            <h4 className="font-bold font-sans mb-4 border-b-2 border-[#111] inline-block pb-1">工作流界面展示</h4>
+            <div className="mb-8 grid grid-cols-1 md:grid-cols-2 gap-4">
+              <div className="border-2 border-[#111] bg-white shadow-[4px_4px_0px_#111]">
+                <div className="p-2 bg-[#f4f4f4] border-b border-[#111]">
+                  <span className="text-xs font-bold font-sans">步骤 1-2：剧本解析 & 风格定义</span>
+                </div>
+                <div className="p-2">
+                  <img src="/step-1-2.png" alt="步骤1-2：剧本解析和风格定义" className="w-full h-auto object-contain" />
+                </div>
+              </div>
+              <div className="border-2 border-[#111] bg-white shadow-[4px_4px_0px_#111]">
+                <div className="p-2 bg-[#f4f4f4] border-b border-[#111]">
+                  <span className="text-xs font-bold font-sans">步骤 3：分镜编排</span>
+                </div>
+                <div className="p-2">
+                  <img src="/step-3.png" alt="步骤3：分镜编排" className="w-full h-auto object-contain" />
+                </div>
+              </div>
+              <div className="border-2 border-[#111] bg-white shadow-[4px_4px_0px_#111]">
+                <div className="p-2 bg-[#f4f4f4] border-b border-[#111]">
+                  <span className="text-xs font-bold font-sans">步骤 4：多模态生成</span>
+                </div>
+                <div className="p-2">
+                  <img src="/step-4.png" alt="步骤4：多模态生成" className="w-full h-auto object-contain" />
+                </div>
+              </div>
+              <div className="border-2 border-[#111] bg-white shadow-[4px_4px_0px_#111]">
+                <div className="p-2 bg-[#f4f4f4] border-b border-[#111]">
+                  <span className="text-xs font-bold font-sans">步骤 5：后期合成 & 资产交付</span>
+                </div>
+                <div className="p-2">
+                  <img src="/step-5.png" alt="步骤5：后期合成和资产交付" className="w-full h-auto object-contain" />
+                </div>
+              </div>
+            </div>
+
             {/* Core Modules Table */}
             <h4 className="font-bold font-sans mb-4 border-b-2 border-[#111] inline-block pb-1">核心功能模块</h4>
             <div className="">
@@ -405,7 +442,7 @@ export default function App() {
               </ul>
 
               {/* Flowchart CSS Recreation */}
-              <div className="border-2 border-[#111] p-4 bg-[#e5e5e5] flex flex-col items-center font-sans text-xs font-bold">
+              <div className="border-2 border-[#111] p-4 bg-[#e5e5e5] flex flex-col items-center font-sans text-xs font-bold mb-6">
                 <div className="bg-white border-2 border-[#111] px-4 py-2 text-center w-full sm:w-auto">前端应用</div>
                 <ArrowDown className="my-2" />
                 <div className="flex flex-col sm:flex-row gap-4 w-full justify-center">
@@ -421,6 +458,20 @@ export default function App() {
                   <div className="bg-white border border-[#111] px-2 py-1 text-center flex-1 sm:flex-none min-w-[100px]">Grsai客户端</div>
                   <div className="bg-white border border-[#111] px-2 py-1 text-center flex-1 sm:flex-none min-w-[100px]">火山引擎客户端</div>
                   <div className="bg-white border border-[#111] px-2 py-1 text-center flex-1 sm:flex-none min-w-[100px]">MiniMax客户端</div>
+                </div>
+              </div>
+
+              {/* AI Config Interface Screenshot */}
+              <div className="border-2 border-[#111] bg-white shadow-[4px_4px_0px_#111]">
+                <div className="p-2 bg-[#f4f4f4] border-b border-[#111]">
+                  <span className="text-xs font-bold font-sans">AI 配置管理界面</span>
+                </div>
+                <div className="p-2">
+                  <img 
+                    src="/ai-config.png" 
+                    alt="AI 配置管理界面" 
+                    className="w-full h-auto object-contain"
+                  />
                 </div>
               </div>
             </div>
@@ -450,6 +501,41 @@ export default function App() {
                 <p className="font-sans text-sm bg-[#f4f4f4] p-3 border border-[#111] mb-3">
                   <strong>定位：</strong> 在提示词生成的基础上，打通完整的「文本 → 批量图像」生产链路。
                 </p>
+                
+                {/* Batch Production Results Showcase */}
+                <div className="mb-6 border-2 border-[#111] bg-white shadow-[4px_4px_0px_#111]">
+                  <div className="grid grid-cols-1 md:grid-cols-2 gap-0">
+                    <div className="border-b md:border-b-0 md:border-r border-[#111]">
+                      <div className="p-2 bg-[#f4f4f4] border-b border-[#111]">
+                        <span className="text-xs font-bold font-sans">国际业务线配图展示</span>
+                      </div>
+                      <div className="p-2">
+                        <img 
+                          src="/batch-production-1.png" 
+                          alt="国际业务线情景会话配图" 
+                          className="w-full h-auto object-contain"
+                        />
+                      </div>
+                    </div>
+                    <div>
+                      <div className="p-2 bg-[#f4f4f4] border-b border-[#111]">
+                        <span className="text-xs font-bold font-sans">中东业务线配图展示</span>
+                      </div>
+                      <div className="p-2">
+                        <img 
+                          src="/batch-production-2.png" 
+                          alt="中东业务线情景会话配图" 
+                          className="w-full h-auto object-contain"
+                        />
+                      </div>
+                    </div>
+                  </div>
+                  <div className="p-4 bg-[#ff5500] text-white border-t border-[#111]">
+                    <p className="font-sans text-sm font-bold">
+                      📊 批量生产成果：共生成 625 张情景会话配图，覆盖国际 + 中东业务线，整体提效 80%，大幅降低了人工书写提示词和图片生成的时间
+                    </p>
+                  </div>
+                </div>
                 
                 {/* Enhanced Flowchart CSS Recreation */}
                 <div className="border-2 border-[#111] p-4 md:p-6 bg-[#f9f9f9]">
@@ -877,23 +963,23 @@ Prompt 架构模板（单行无断层输出格式）：
           </div>
 
           <div className="p-6 md:p-8 bg-white">
-            <h2 className="text-2xl font-bold font-sans mb-6">七、下季度规划</h2>
+            <h2 className="text-2xl font-bold font-sans mb-6">七、下季度规划（Q2 2026）</h2>
             <div className="">
               <table className="w-full text-left border-collapse border border-[#111] font-sans text-sm break-words">
                 <thead>
                   <tr className="bg-[#111] text-white">
                     <th className="p-3 border border-[#111] w-12 text-center">序号</th>
                     <th className="p-3 border border-[#111]">规划方向</th>
-                    <th className="p-3 border border-[#111]">说明</th>
+                    <th className="p-3 border border-[#111]">AI 赋能点</th>
                   </tr>
                 </thead>
                 <tbody>
                   {[
-                    ['1', '测试体系建设', '为核心 AI 服务模块补充集成与单元测试'],
-                    ['2', '进行新的 AI 探索', '不断的学习解决新问题'],
-                    ['3', '提示词规则库', '将分镜、生图、视频等提示词规则沉淀为统一知识库'],
-                    ['4', '工作流优化', '进一步提升批量生产的吞吐量和成功率'],
-                    ['5', '新功能探索', '探索音频配置、视频编辑自动化等新功能方向']
+                    ['1', '中东绘本视频生产', '中东合规提示词模板库；批量生成符合 ME 合规的绘本分镜与视频'],
+                    ['2', '精灵小屋装扮场景生成', '场景描述→图像生成工作流；风格迁移与 IP-Adapter 技术；用户自定义装扮元素的 AI 辅助设计'],
+                    ['3', '口语练习智能陪练', '集成语音识别与评测 API；多角色 AI 对话引擎；个性化学习路径推荐算法'],
+                    ['4', 'AI 工作流性能优化', '异步任务队列优化；多模型智能路由策略升级；失败重试与降级机制完善'],
+                    ['5', '提示词工程知识库', '提示词效果追踪与 A/B 测试；最佳实践沉淀与复用；团队协作与版本管理']
                   ].map((row, i) => (
                     <tr key={i} className="hover:bg-[#f4f4f4]">
                       <td className="p-3 border border-[#111] text-center font-mono font-bold">{row[0]}</td>
