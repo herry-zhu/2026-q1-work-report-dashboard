@@ -7,7 +7,7 @@ export default function App() {
   const reportRef = useRef<HTMLDivElement>(null);
   const [isGenerating, setIsGenerating] = useState(false);
   const [imgBase64, setImgBase64] = useState<string>('/v-pro-studio.png');
-  const [modalContent, setModalContent] = useState<{ title: string; content: string } | null>(null);
+  const [modalContent, setModalContent] = useState<{ title: string; content: string; image?: string } | null>(null);
 
   useEffect(() => {
     // Try to load local image first, fallback to placeholder if not available
@@ -505,25 +505,25 @@ export default function App() {
                 {/* Batch Production Results Showcase */}
                 <div className="mb-6 border-2 border-[#111] bg-white shadow-[4px_4px_0px_#111]">
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-0">
-                    <div className="border-b md:border-b-0 md:border-r border-[#111]">
+                    <div className="border-b md:border-b-0 md:border-r border-[#111] cursor-pointer hover:opacity-90 transition-opacity" onClick={() => setModalContent({ title: '国际业务线配图展示', content: '', image: '/batch-production-2.png' })}>
                       <div className="p-2 bg-[#f4f4f4] border-b border-[#111]">
                         <span className="text-xs font-bold font-sans">国际业务线配图展示</span>
                       </div>
                       <div className="p-2">
                         <img 
-                          src="/batch-production-1.png" 
+                          src="/batch-production-2.png" 
                           alt="国际业务线情景会话配图" 
                           className="w-full h-auto object-contain"
                         />
                       </div>
                     </div>
-                    <div>
+                    <div className="cursor-pointer hover:opacity-90 transition-opacity" onClick={() => setModalContent({ title: '中东业务线配图展示', content: '', image: '/batch-production-1.png' })}>
                       <div className="p-2 bg-[#f4f4f4] border-b border-[#111]">
                         <span className="text-xs font-bold font-sans">中东业务线配图展示</span>
                       </div>
                       <div className="p-2">
                         <img 
-                          src="/batch-production-2.png" 
+                          src="/batch-production-1.png" 
                           alt="中东业务线情景会话配图" 
                           className="w-full h-auto object-contain"
                         />
@@ -1031,7 +1031,8 @@ Prompt 架构模板（单行无断层输出格式）：
       {modalContent && (
         <Modal 
           title={modalContent.title} 
-          content={modalContent.content} 
+          content={modalContent.content}
+          image={modalContent.image}
           onClose={() => setModalContent(null)} 
         />
       )}
@@ -1071,11 +1072,11 @@ function Crosshair({ className }: { className?: string }) {
   );
 }
 
-function Modal({ title, content, onClose }: { title: string; content: string; onClose: () => void }) {
+function Modal({ title, content, image, onClose }: { title: string; content: string; image?: string; onClose: () => void }) {
   return (
-    <div className="fixed inset-0 bg-black/50 z-50 flex items-center justify-center p-4" onClick={onClose}>
+    <div className="fixed inset-0 bg-black/80 z-50 flex items-center justify-center p-4" onClick={onClose}>
       <div 
-        className="bg-white border-4 border-[#111] shadow-[8px_8px_0px_#111] max-w-4xl w-full max-h-[90vh] overflow-hidden flex flex-col"
+        className={`bg-white border-4 border-[#111] shadow-[8px_8px_0px_#111] max-h-[90vh] overflow-hidden flex flex-col ${image ? 'max-w-6xl w-full' : 'max-w-4xl w-full'}`}
         onClick={(e) => e.stopPropagation()}
       >
         <div className="flex items-center justify-between p-4 border-b-4 border-[#111] bg-[#111] text-white">
@@ -1088,7 +1089,11 @@ function Modal({ title, content, onClose }: { title: string; content: string; on
           </button>
         </div>
         <div className="p-6 overflow-y-auto font-sans text-sm text-gray-800 whitespace-pre-wrap leading-relaxed">
-          {content}
+          {image ? (
+            <img src={image} alt={title} className="w-full h-auto object-contain" />
+          ) : (
+            content
+          )}
         </div>
       </div>
     </div>
